@@ -1,0 +1,76 @@
+---
+title: 2026-12-22 Roll
+date: 2026-12-22T22:24:10.424327Z
+image: '/img/2026/2026-12-22 Roll/4.png'
+preview: 'A bunch of good news.'
+tags:
+- life
+- photo roll
+---
+
+Russia is still trying to conquer Ukraine, and Ukraine still fights back. I don't see how it can end anytime soon. I
+would very much like Russians to stop and go home, but until then:
+
+!! Here is how you can help Ukrainians
+! handshake
+- There are many pets in the fighting area whose owners were killed or displaced. They need food and medical care.
+[uanimals.org](https://uanimals.org/en/) does a great job helping them.
+
+- I know [motohelp.ua](https://motohelp.ua/) from my motorcycle life in Ukraine. They were saving lives then and do
+the same now.
+
+- [hospitallers.life](https://www.hospitallers.life/) are risking lives saving others on the front line.
+
+- Most importantly, all of that does not make much sense if the army of Ukraine does not have enough rounds, warm
+clothes, vehicles, etc. [prytulafoundation.org](https://prytulafoundation.org/en) does an excellent job helping with
+that.
+!!
+
+## Driver's license
+
+After five years of waiting, I got a German driver's license. Germany added Ukraine to [the list of countries](https://www.gesetze-im-internet.de/fev_2010/anlage_11.html) whose driver's license can be exchanged without exams. I applied the same day I read the news and got my driver's license two weeks later.
+
+When I received an email saying it was ready for pickup, I got extremely excited and booked the wrong appointment. I realized it only at 8:00, sitting in the queue. That same morning, I sent a message via the contact form on [muenchen.de](https://www.muenchen.de/meta/kontaktformular), explaining the situation. Got a reply in 5 min, and picked up my new driver's license the next morning. IDK why people complain about German bureaucracy. It went as smoothly as it can be.
+
+My driver's license also covers small tractors, which makes me think about that goat farm.
+
+## Norway
+
+Yeah, in the [Denmark preparation](/post/Denmark.html) post I wrote that instead of Denmark we would go to Georgia. It didn't happen either. Things happened, and in October we went to Norway. We found a cabin in the middle of nowhere with a view of a fjord, a mountain with a glacier, and a wood stove. A combo that is hard to beat.
+
+We were driving around those unbelievably beautiful landscapes in an electric Toyota. That was my first time driving an electric car. At first, I missed the tactile and auditory feedback from the engine, but I quickly got used to it. Also, Norway's infrastructure for e-cars is on another level. We were never limited by the range, and explored every little road in the area. I think that electric cars make a lot of sense.
+
+On one of the days, David and Julia invited us to [SKOTTNESET FERIESENTER](https://skottneset.no) on a fishing trip ❤️. The place had everything you could imagine for fishing, including a huge walk-in freezer and boats for rent. In the morning, while it was still dark, we went out to sea. TBH, I do not think I have ever been so successful. We were eating fish the rest of our stay in Norway. And those fjords look even better from the sea.
+
+I do not think I have ever seen so many ticks in my life as in those two weeks. Norway, this is unacceptable. The amount of ticks is too damn high.
+
+## Music
+
+I used my voice as an instrument for the first time and realized that, like any other acoustic instrument, I need a soundproof room to practice.
+
+{{youtube|https://www.youtube.com/embed/COeDw3o2Beg}}
+
+Digitakt and Multistomp added so many possibilities to my setup that I am struggling to finish anything. Nonetheless, I recorded a few tracks I really like. No promises, but it looks like the next album is taking shape.
+
+## Motorcycle
+
+I started to look for a motorcycle as soon as we got back from Norway. I have always owned Hondas, but since we are living in Bavaria, I thought it was a good time to try BMW.
+
+Initially, I was looking for an 1150 GS, the one from [Long Way Round](https://www.longway.tv/long-way-round). But I watched a few buying guides, and all of them were like: "If you have the budget, go to the next model. It is considerably lighter, has more power, and fewer problems." So I widened the search and found a 2007 1200 GS within my budget. It has an air-cooled boxer engine, driveshaft, and Telelever front suspension. I had never owned/ridden anything like that. Mine also has a few additional bells and whistles, such as an upgraded suspension and hard panniers. Huge thanks to Helmut, who helped with negotiations and pickup.
+
+While I was busy with legal stuff, it became too cold and wet to ride. So I only test-rode it before buying. Looking forward to the warm days like never before.
+
+## Software
+
+- [YAMD got faster](/post/YAMD%200.20.0.html).
+- I once got dangerously close to the limits of my free tier at [Cloudinary](https://cloudinary.com), and that's how [Bar](https://github.com/Lurk/bar) got a local image gallery and image processing. The result of a `{{gallery|/img/2026/2026-12-22 Roll/gal/}}` you can see at the end of this page.
+- For years I relied on Cloudinary for web analytics, but since I am moving pictures away, I added a basic statistics page to [Serve](https://github.com/Lurk/serve). Now I know that in the last 30 days, barhamon.com TTFB was p50: 1.3 ms, p95: 4.6 ms, p99: 4.9 ms. I also know that it sent 6.5 GB of data and served 259_382 requests, out of which: 
+ - 2xx: 82_033
+ - 3xx: 4_869 
+ - 4xx: 172_411 (66.5% of all requests are scanner noise. Background radiation of the web.)
+ - 5xx: 69 (nice)
+- I got annoyed enough by [that WebKit bug](https://bugs.webkit.org/show_bug.cgi?id=288394) to submit a [PR](https://github.com/WebKit/WebKit/pull/77444). If you know how I can get it reviewed, please drop me a message.
+
+## Pictures
+
+{{gallery|/img/2026/2026-12-22 Roll/gal/}}
